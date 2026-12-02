@@ -138,20 +138,20 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 <table>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Login.png" width="420" alt="Login"><br><sub><img width="1919" height="1077" alt="Tela_Login" src="https://github.com/user-attachments/assets/582b79a7-2420-4f58-b9b7-7b030ef4928c" /></sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Principal.png" width="420" alt="Tela principal"><br><sub>    </sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/be27b2cd-62e0-4a52-a9d2-79f18b483790" width="420" alt="Login"><br><sub>Login</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/4adee51d-abec-42e4-aa28-eae525d616ab" width="420" alt="Tela principal"><br><sub>Tela principal</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Cadastros.png" width="420" alt="Menu de Cadastros"><br><sub>Menu de Cadastros</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Cadastro_Pessoas.png" width="420" alt="Cadastro de Pessoas, com busca de CEP"><br><sub>Cadastro de Pessoas, com busca de CEP</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/9c7127bb-2952-4b61-b654-f76736d8f025" width="420" alt="Menu de Cadastros"><br><sub>Menu de Cadastros</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/bf5546f3-6951-48ac-af4e-9fe7739ba057" width="420" alt="Cadastro de Pessoas"><br><sub>Cadastro de Pessoas</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Emissao_NFe_Saida.png" width="420" alt="Emissão de NF-e de saída"><br><sub>Emissão de NF-e de saída</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Emissao_NFe_Entrada.png" width="420" alt="Emissão de NF-e de entrada"><br><sub>Emissão de NF-e de entrada</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/8c656d71-7cad-4c12-acc3-02af83a339d3" width="420" alt="Emissão de NF-e de saída"><br><sub>Emissão de NF-e de saída</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/2a9fd27d-df0b-4766-ae61-771010f143fa" width="420" alt="Emissão de NF-e de entrada"><br><sub>Emissão de NF-e de entrada</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Emissao_OS.png" width="420" alt="Emissão de Ordem de Serviço"><br><sub>Emissão de Ordem de Serviço</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Consulta_OS.png" width="420" alt="Consulta de Ordens de Serviço"><br><sub>Consulta de Ordens de Serviço</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/42702927-baa7-4f72-bda1-6e0dd968e16a" width="420" alt="Emissão de Ordem de Serviço"><br><sub>Emissão de Ordem de Serviço</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b0781c20-86fc-425a-b8e5-49770e0d2cd4" width="420" alt="Consulta de Ordens de Serviço"><br><sub>Consulta de Ordens de Serviço</sub></td>
   </tr>
 </table>
 
@@ -162,8 +162,32 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 <table>
   <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/f7e0dbdc-5bec-4dfd-aa4a-74de2fa0ca38" width="420" alt="Menu de Saídas"><br><sub>Menu de Saídas</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/7b5281cc-2a0a-469b-9f84-216348085b5c" width="420" alt="Consulta de NF-e de saída"><br><sub>Consulta de NF-e de saída</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/21a29869-0e9e-4ef4-ba80-ff26d744eb69" width="420" alt="Cadastro de Produtos e Serviços"><br><sub>Cadastro de Produtos e Serviços</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/6ba6d5d5-e23e-4a2d-b95c-25f2fb30a933" width="420" alt="Consulta de Produtos e Serviços"><br><sub>Consulta de Produtos e Serviços</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/ab7202e1-f3be-4596-82f4-aad2b76476b2" width="420" alt="Consulta de Pessoas"><br><sub>Consulta de Pessoas</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/fe529288-d81c-4b8b-a50a-4030ff96a8cb" width="420" alt="Consulta de Usuários"><br><sub>Consulta de Usuários</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/93c4415b-491d-4bc7-8888-8930835d0ed9" width="420" alt="Consulta de NF-e de entrada"><br><sub>Consulta de NF-e de entrada</sub></td>
+    <td></td>
+  </tr>
+</table>
+
+</details>
+<summary>Ver mais telas</summary>
+
+<br>
+
+<table>
+  <tr>
     <td align="center"><img src="Imagens%20do%20README/Tela_Saidas.png" width="420" alt="Menu de Saídas"><br><sub>Menu de Saídas</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Consulta_NFe_Entrada.png" width="420" alt="Consulta de NF-e de entrada"><br><sub>Consulta de NF-e de entrada</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/565c7dac-1e38-45ad-bc79-a564206368d3" width="420" alt="Consulta de NF-e de entrada"><br><sub>Consulta de NF-e de entrada</sub></td>
   </tr>
   <tr>
     <td align="center"><img src="Imagens%20do%20README/Tela_Cadastro_Produtos.png" width="420" alt="Cadastro de Produtos e Serviços"><br><sub>Cadastro de Produtos e Serviços</sub></td>
@@ -178,6 +202,8 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 </details>
 
 ## Autores
-JacksonGiordani   - <img width="1919" height="1077" alt="Tela_Login" src="https://github.com/user-attachments/assets/0d150ebd-5cf7-47fc-b059-9bc7cf252420" />
+JacksonGiordani   -   PinguinRei6465165
 
-<!-- Nomes e links dos perfis do GitHub -->
+
+
+
