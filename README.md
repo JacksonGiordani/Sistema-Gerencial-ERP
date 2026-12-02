@@ -1,3 +1,4 @@
+
 # Sistema de Gestão Empresarial
 
 Aplicação desktop em Java para controle de cadastros, entradas e saídas fiscais e ordens de serviço, com banco de dados MySQL e geração de documentos em PDF.
@@ -137,8 +138,8 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 <table>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Login.png" width="420" alt="Login"><br><sub>Login</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Principal.png" width="420" alt="Tela principal"><br><sub>Tela principal</sub></td>
+    <td align="center"><img src="Imagens%20do%20README/Tela_Login.png" width="420" alt="Login"><br><sub><img width="1919" height="1077" alt="Tela_Login" src="https://github.com/user-attachments/assets/582b79a7-2420-4f58-b9b7-7b030ef4928c" /></sub></td>
+    <td align="center"><img src="Imagens%20do%20README/Tela_Principal.png" width="420" alt="Tela principal"><br><sub>    </sub></td>
   </tr>
   <tr>
     <td align="center"><img src="Imagens%20do%20README/Tela_Cadastros.png" width="420" alt="Menu de Cadastros"><br><sub>Menu de Cadastros</sub></td>
@@ -177,5 +178,6 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 </details>
 
 ## Autores
+JacksonGiordani   - <img width="1919" height="1077" alt="Tela_Login" src="https://github.com/user-attachments/assets/0d150ebd-5cf7-47fc-b059-9bc7cf252420" />
 
 <!-- Nomes e links dos perfis do GitHub -->
