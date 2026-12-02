@@ -1,5 +1,5 @@
 
-# Sistema de Gestão Empresarial
+# Sistema de Gestão Empresarial - ERP
 
 Aplicação desktop em Java para controle de cadastros, entradas e saídas fiscais e ordens de serviço, com banco de dados MySQL e geração de documentos em PDF.
 
@@ -186,16 +186,16 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 <table>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Saidas.png" width="420" alt="Menu de Saídas"><br><sub>Menu de Saídas</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/e8c81919-034d-43d6-8c24-961bc629d125" width="420" alt="Menu de Saídas"><br><sub>Menu de Saídas</sub></td>
     <td align="center"><img src="https://github.com/user-attachments/assets/565c7dac-1e38-45ad-bc79-a564206368d3" width="420" alt="Consulta de NF-e de entrada"><br><sub>Consulta de NF-e de entrada</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Cadastro_Produtos.png" width="420" alt="Cadastro de Produtos e Serviços"><br><sub>Cadastro de Produtos e Serviços</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Consulta_Cadastro_Produtos.png" width="420" alt="Consulta de Produtos e Serviços"><br><sub>Consulta de Produtos e Serviços</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b97df99a-01e7-461f-a032-9cf194d3442d" width="420" alt="Cadastro de Produtos e Serviços"><br><sub>Cadastro de Produtos e Serviços</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/9fcce6e2-d3e3-4145-b083-d5a116ce605b" width="420" alt="Consulta de Produtos e Serviços"><br><sub>Consulta de Produtos e Serviços</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Consulta_Cadastro_Pessoas.png" width="420" alt="Consulta de Pessoas"><br><sub>Consulta de Pessoas</sub></td>
-    <td align="center"><img src="Imagens%20do%20README/Tela_Consulta_Cadastro_Usuarios.png" width="420" alt="Consulta de Usuários"><br><sub>Consulta de Usuários</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/df4ace58-9c12-4e7a-a6b1-0450a3a9e970" width="420" alt="Consulta de Pessoas"><br><sub>Consulta de Pessoas</sub></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/abbc9700-7b1a-47aa-bce3-f96659b033d9" width="420" alt="Consulta de Usuários"><br><sub>Consulta de Usuários</sub></td>
   </tr>
 </table>
 
@@ -203,6 +203,11 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 ## Autores
 JacksonGiordani   -   PinguinRei6465165
+<img width="1919" height="1079" alt="Tela_Cadastro_Produtos"  />
+<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Produtos"  />
+<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Usuarios"  />
+<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Pessoas"  />
+<img width="1919" height="1079" alt="Tela_Saidas"  />
 
 
 
