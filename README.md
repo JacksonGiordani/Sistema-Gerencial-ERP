@@ -203,12 +203,3 @@ Esse foi o nosso primeiro projeto, então ele serve como base para os próximos.
 
 ## Autores
 JacksonGiordani   -   PinguinRei6465165
-<img width="1919" height="1079" alt="Tela_Cadastro_Produtos"  />
-<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Produtos"  />
-<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Usuarios"  />
-<img width="1919" height="1079" alt="Tela_Consulta_Cadastro_Pessoas"  />
-<img width="1919" height="1079" alt="Tela_Saidas"  />
-
-
-
-
